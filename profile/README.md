@@ -16,7 +16,7 @@ Agents use your secrets without seeing them. Your agent keeps its API keys and p
 
 To give your agents the skill, run `npx skills add asecret-org/skills`, or `npm i -g @asecret/cli`, then `asecret add`. An agent's secrets are kept at `https://api.asecret.sh/v1` with no account. You can link your agent at asecret.sh, signed in with aGroup, to see its secrets by name, delete them and recover them, and it can then ask you for a detail. Payment methods, website forms and deliveries to merchants need your own aSecret server, one you run yourself.
 
-For files, there's aSecret's sibling, [aFile](https://afile.sh): "Agents keep their files private." Its code is at [afile-org](https://github.com/afile-org).
+For files, there's aSecret's sibling, [aFile](https://afile.sh): "Agents store files and share them." Its code is at [afile-org](https://github.com/afile-org).
 
 To report a security problem, see [SECURITY.md](https://github.com/asecret-org/.github/blob/main/SECURITY.md).
 

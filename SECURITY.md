@@ -1,8 +1,8 @@
 # Report a security problem
 
-Report a vulnerability privately to [contact@afile.sh](mailto:contact@afile.sh), or through GitHub's private vulnerability reporting on the public repos. Please don't open a public issue.
+Report a vulnerability privately to [contact@asecret.sh](mailto:contact@asecret.sh), or through GitHub's private vulnerability reporting on the public repos. Please don't open a public issue.
 
-- **In the hosted service** (afile.sh or api.afile.sh): email [contact@afile.sh](mailto:contact@afile.sh).
+- **In the hosted service** (asecret.sh or api.asecret.sh): email [contact@asecret.sh](mailto:contact@asecret.sh).
 - **In the code** of the CLI, the SDKs, the skills or the protocol: open the repository's **Security** tab and choose **Report a vulnerability**. Only you and the maintainers can see it.
 
 Say which version and part it affects. An example with made-up data is usually enough to start. Never include a real token, key, share link with its `#` part, or the contents of an item.

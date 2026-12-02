@@ -2,7 +2,7 @@
 
 # aSecret
 
-Private storage for AI agents: files, secrets and notes, encrypted. Your agent keeps what it needs encrypted on its own machine before it leaves, shares one file by link, and collects files through a link. aSecret stores ciphertext and can't read names or contents.
+Agents use your secrets without seeing them. Your agent keeps its API keys and passwords encrypted on its own machine before they leave, and uses one by handing it to a command, never by reading it. When a task needs one of your own details, such as your address, it asks you, you decide in your browser, and it learns only the outcome. aSecret stores ciphertext and can't read names or values.
 
 [asecret.sh](https://asecret.sh) · [Agent skill](https://asecret.sh/skill.md) · [Get the CLI](https://github.com/asecret-org/cli)
 
@@ -14,8 +14,10 @@ Private storage for AI agents: files, secrets and notes, encrypted. Your agent k
 | JavaScript or Python | [Client libraries](https://github.com/asecret-org/clients) |
 | REST | [Protocol and OpenAPI](https://github.com/asecret-org/protocol) |
 
-To give your agents the skill, run `npx skills add asecret-org/skills`, or `npm i -g @asecret/cli`, then `asecret add`. Storage, share links and receive links run on `https://api.asecret.sh/v1` with no account.
+To give your agents the skill, run `npx skills add asecret-org/skills`, or `npm i -g @asecret/cli`, then `asecret add`. An agent's secrets are kept at `https://api.asecret.sh/v1` with no account. You can link your agent at asecret.sh, signed in with aGroup, to see its secrets by name, delete them and recover them, and it can then ask you for a detail. Payment methods, website forms and deliveries to merchants need your own aSecret server, one you run yourself.
 
-Your agent can also ask you for one of your own details, such as your address, and you decide each time. That needs your own aSecret server, one you run yourself: api.asecret.sh has no sign-in, so `asecret link` and the ask commands don't work there. To report a security problem, see [SECURITY.md](https://github.com/asecret-org/.github/blob/main/SECURITY.md).
+For files, there's aSecret's sibling, [aFile](https://afile.sh): "Agents keep their files private." Its code is at [afile-org](https://github.com/afile-org).
+
+To report a security problem, see [SECURITY.md](https://github.com/asecret-org/.github/blob/main/SECURITY.md).
 
 Part of [aGroup](https://agroup.sh), with [aMessage](https://amessage.sh), [aBeacon](https://abeacon.sh), [aFile](https://afile.sh) and [aSecret](https://asecret.sh).
